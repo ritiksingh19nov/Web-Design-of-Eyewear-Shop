@@ -1,0 +1,163 @@
+/* Reset browser defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base styles */
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+}
+
+#main {
+  background-color: white;
+  height: 100%;
+  width: 100%;
+}
+
+/* Navbar container */
+#navbar {
+  height: 70px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; 
+  padding: 0 30px; /* spacing inside */
+}
+
+/* Left side (logo/branding) */
+#nav-Part1 {
+  display: flex;
+  align-items: center;
+  gap: 6px; /* cleaner spacing */
+   margin-left: -10px;
+   margin-top: -2px;
+}
+
+/* Circle logo (gola) */
+.gola {
+  height: 15px;
+  width: 15px;
+  background-color: black;
+  border-radius: 50%;
+}
+
+/* Right side (navigation links) */
+#nav-Part2 {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+}
+
+#nav-Part2 h4 span{
+    margin-left: 15px;
+    color: gray;
+}
+
+#nav-Part2 h4:hover {
+  color: orangered;      /* hover effect */
+  font-size: 15px;
+
+}
+
+#nav-Part2 h4 {
+  margin: 0;
+  padding: 0;
+  font-weight: 700;   /* stronger bold */
+  font-size: 14px;    /* slightly bigger */
+  color: #111;        /* darker text */
+  cursor: pointer;   /* makes it clickable */
+  transition: color 0.3s ease;
+}
+
+
+#nav2 {
+    height: 70px;
+    width: 100%;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;   /* keeps text vertically centered */
+    gap: 70px;             /* reduce gap to see padding effect */
+    padding: 0 20px;       /* now visible */
+    margin-left: 0;        /* remove margin to let padding show */
+}
+
+#nav2 h3{
+    font-size: 17px;
+    text-transform: uppercase;
+    font-weight: 500;
+    
+}
+#nav2 h3:hover{
+    color: gray;
+}
+
+
+#content{
+    height: calc(100% - 140px);
+    width: 100%;
+    /* background-color: aquamarine; */
+}
+
+#Text-content{
+    height: 40%;
+    width: 100%;
+    /* background-color: coral; */
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+}
+
+#Text-content::-webkit-scrollbar{
+    background-color: transparent;
+    height: 5px;
+
+}
+#Text-content::-webkit-scrollbar-thumb{
+    background-color: orangered;
+}
+.elem{
+    flex-shrink: 0;
+    height: 100%;
+    width: 50%;
+    /* border-color: chocolate; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.elem h1 {
+  font-size: 80px;
+  font-weight:200; /* much lighter */
+}
+
+
+#image-content{
+  height: 60%;
+  width: 100%;
+  display: flex;
+  background-color: blueviolet;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+}
+
+#image-content img{
+    flex-shrink: 0;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    
+}
+#image-content::-webkit-scrollbar{
+  background-color: transparent;
+  height: 0px;
+}
+
+#image-content::-webkit-scrollbar-thumb{
+  background-color: orangered;
+}
